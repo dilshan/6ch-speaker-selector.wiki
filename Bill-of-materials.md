@@ -1,0 +1,1 @@
+The following tables contain components needed to assemble the 6-channel speaker selector circuit. To overcome the PCB manufacturing cost and to reduce the board size, we employ many surface-mounted components in this design.
