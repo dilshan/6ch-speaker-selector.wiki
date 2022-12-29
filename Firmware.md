@@ -7,4 +7,4 @@ cd firmware
 make
 ```
 
-The output file (`spk-selector.ihx`) is generated in the same directory.
+If the compilation is successful, the output file (`spk-selector.ihx`) is generated in the same directory.
