@@ -20,3 +20,5 @@ The following tables contain components needed to assemble the 6-channel speaker
 | J3                                                            | [2.50mm 8-pin JST connector](https://s.click.aliexpress.com/e/_DePUKIF)	   	           |              | 1        |           							     |
 | J5, J6, J7, J8, J9, J10, J11                                  | [5.08mm 4-pin 2EDGK, 2EDGR](https://s.click.aliexpress.com/e/_Dlj6usX) (Plug-in screw terminal)  |              | 7        |           							     |
 | J12                                                           | 2.54mm 4-pin male header                     							   |              | 1        |           							     |
+| | 0.36inch, Single Digit, Common Cathode, Red, Seven Segment Display |   | 1 | |
+| | 16mm Push Button |   | 1 | |
