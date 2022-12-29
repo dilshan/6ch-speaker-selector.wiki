@@ -1,0 +1,1 @@
+The firmware of the 6-channel speaker selector is developed using SDCC. To build the firmware clone this Git repository and 
