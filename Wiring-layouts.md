@@ -7,3 +7,9 @@ This page describes all the wiring layouts of the 6-channel speaker selector boa
 To reduce the cost and minimize the front panel complexity, we suggest using the dot indicator of the seven-segment display as a mute indicator. 
 
 ![Wiring layout for SSD](images/ssd-wire-layout.jpg)
+
+### Speaker select button
+
+For the *Speaker select button* use a 16mm panel mount type push switch. 
+
+![Wiring layout for push switch](images/spk-select-button.jpg)
