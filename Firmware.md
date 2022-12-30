@@ -19,7 +19,7 @@ To flash the firmware connect the *[STC programmer](https://s.click.aliexpress.c
 
 ISP port pinouts are clearly marked on top side of the PCB.
 
-To transfer the firmware, the Make file uses [*stcgal*](https://github.com/grigorig/stcgal). The latest version of *stcgal* can obtain through *PIP*:
+To transfer the firmware, the Make file uses [*stcgal*](https://github.com/grigorig/stcgal). The [latest version of *stcgal*](https://pypi.org/project/stcgal/) can obtain through *PIP*:
 
 ```
 pip3 install stcgal
