@@ -1,0 +1,8 @@
+- [Home](https://github.com/dilshan/6ch-speaker-selector/wiki)
+- [Bill of materials](Bill-of-materials)
+- [Printed circuit board](Printed-circuit-board)
+- [Soldering and assembling](Soldering-and-assembling)
+- [Wiring layouts](Wiring-layouts)
+- [Firmware](Firmware)
+- [Schematic diagram](https://github.com/dilshan/6ch-speaker-selector/blob/main/resources/6ch-speaker-selector-schematic.pdf)
+- [License](License)
