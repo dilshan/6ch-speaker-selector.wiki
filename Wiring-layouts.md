@@ -2,3 +2,7 @@ This page describes all the wiring layouts of the 6-channel speaker selector boa
 
 ![Wiring layouts](images/6ch-spk-selector-wire-v2.jpg)
 
+### Seven-segment display and mute indicator
+
+To reduce the cost and minimize the front panel complexity, we suggest using the dot indicator of the seven-segment display as a mute indicator. 
+
