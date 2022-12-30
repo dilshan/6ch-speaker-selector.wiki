@@ -15,6 +15,10 @@ If the compilation is successful, the output file (`spk-selector.ihx`) is genera
 
 To flash the firmware connect the *STC programmer* or *5V UART to the USB adapter* to the ISP port (**J12**).
 
+![ISP port](images/isp-port.jpg)
+
+ISP port pinouts are clearly marked on top of the PCB.
+
 To transfer the firmware the Make file uses [*stcgal*](https://github.com/grigorig/stcgal). The latest version of *stcgal* can obtain through *PIP*:
 
 ```
