@@ -13,7 +13,7 @@ If the compilation is successful, the output file (`spk-selector.ihx`) is genera
 
 ### Flash firmware
 
-To flash the firmware connect the *STC programmer* or *5V UART to the USB adapter* to the ISP port (**J12**).
+To flash the firmware connect the *[STC programmer](https://s.click.aliexpress.com/e/_DebwZmr)* or *[5V UART to the USB adapter](https://s.click.aliexpress.com/e/_DEty2Pd)* to the ISP port (**J12**).
 
 ![ISP port](images/isp-port.jpg)
 
