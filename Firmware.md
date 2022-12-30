@@ -20,7 +20,7 @@ To transfer the firmware the Make file uses [*stcgal*](https://github.com/grigor
 ```
 pip3 install stcgal
 ```
-To transfer the firmware follow the steps listed below:
+To transfer the firmware, follow the steps listed below:
 
 1. Apply power (DC 12V) to the speaker selector board.
 2. Execute firmware transfer by issuing the `make flash` command.
