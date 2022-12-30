@@ -17,7 +17,7 @@ To flash the firmware connect the *[STC programmer](https://s.click.aliexpress.c
 
 ![ISP port](images/isp-port.jpg)
 
-ISP port pinouts are clearly marked on top of the PCB.
+ISP port pinouts are clearly marked on top side of the PCB.
 
 To transfer the firmware the Make file uses [*stcgal*](https://github.com/grigorig/stcgal). The latest version of *stcgal* can obtain through *PIP*:
 
