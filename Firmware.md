@@ -28,5 +28,5 @@ To transfer the firmware, follow the steps listed below:
 
 1. Apply power (DC 12V) to the speaker selector board.
 2. Execute firmware transfer by issuing the `make flash` command.
-3. Disconnect power to the speaker selector board for 2 - 3 seconds.
+3. Disconnect power to the speaker selector board for **2 - 3** seconds.
 4. Reapply the power to initiate the firmware transfer.
