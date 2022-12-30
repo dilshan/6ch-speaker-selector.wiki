@@ -13,7 +13,7 @@ The parameters which we used to manufacture the PCB is in the below table:
 | Surface finish   | HASL lead-free   |
 | PCB solder mask  | Green            |
 
-PCB of this project is fabricated by using PCBWay. The original version of this PCB is available to order in the PCBWay project directory.
+PCB of this project is fabricated by using PCBWay. The original version of this PCB is available to [order in the PCBWay project directory](https://www.pcbway.com/project/shareproject/6_channel_stereo_speaker_selector_a32e4deb.html).
 
 A 3D model of the PCB is illustrated below:
 
